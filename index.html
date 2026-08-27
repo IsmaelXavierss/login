@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <div class="tabs">
+      <button id="tabLogin" class="tab active" type="button">Entrar</button>
+      <button id="tabRegister" class="tab" type="button">Cadastrar</button>
+    </div>
+
+    <form id="loginForm" class="form" novalidate>
+      <h1>Entrar</h1>
+      <label>
+        E-mail
+        <input type="email" id="loginEmail" required autocomplete="email" />
+      </label>
+      <label>
+        Senha
+        <input type="password" id="loginPassword" required autocomplete="current-password" />
+      </label>
+      <button type="submit">Entrar</button>
+      <p class="msg" id="loginMsg" role="alert"></p>
+    </form>
+
+    <form id="registerForm" class="form hidden" novalidate>
+      <h1>Criar conta</h1>
+      <label>
+        Nome
+        <input type="text" id="registerName" autocomplete="name" />
+      </label>
+      <label>
+        E-mail
+        <input type="email" id="registerEmail" required autocomplete="email" />
+      </label>
+      <label>
+        Senha
+        <input type="password" id="registerPassword" required autocomplete="new-password" />
+      </label>
+      <button type="submit">Cadastrar</button>
+      <p class="msg" id="registerMsg" role="alert"></p>
+    </form>
+
+    <section id="dashboard" class="hidden">
+      <h1>Bem-vindo(a)!</h1>
+      <p id="userInfo"></p>
+      <button id="logoutBtn" type="button">Sair</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
